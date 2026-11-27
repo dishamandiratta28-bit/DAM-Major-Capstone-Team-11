@@ -1,12 +1,15 @@
-# DAP-Major-Capstone-TeamName
+# DAM-Major-Capstone-Team 11
 **Major Capstone of Data Analytics using Python**
 
 ## Team members
 | Name | GitHub | Role |
 |------|--------|------|
-| _Member 1_ | _@handle_ | _fill in_ |
-| _Member 2_ | _@handle_ | _fill in_ |
-| _Member 3_ | _@handle_ | _fill in_ |
+| Disha Mandiratta | _@handle_ | _fill in_ |
+| Tamanna Joshi | _@handle_ | _fill in_ |
+| Karan Siwas | _@handle_ | _fill in_ |
+| Mahak Sahu | _@handle_ | _fill in_ |
+| Divyansh Gupta | _@handle_ | _fill in_ |
+
 
 ## Domain
 Marketing / Product analytics (consumer dating app).
