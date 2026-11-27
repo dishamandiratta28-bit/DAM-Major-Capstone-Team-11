@@ -1,0 +1,21 @@
+variable,type,levels,min/max_count_ratio,uniform_gof_p,looks_uniform(p>0.05)
+gender,categorical,6,0.985,0.9346845271121352,True
+sexual_orientation,categorical,8,0.968,0.505897647855333,True
+location_type,categorical,6,0.965,0.2959272364864345,True
+income_bracket,categorical,7,0.966,0.45246499088004066,True
+education_level,categorical,9,0.965,0.3919205776337099,True
+relationship_intent,categorical,6,0.973,0.4604541697692839,True
+body_type,categorical,6,0.968,0.273330409357721,True
+swipe_time_of_day,categorical,6,0.969,0.3191390601981233,True
+zodiac_sign,categorical,12,0.943,0.1760132417475087,True
+app_usage_time_label,categorical,7,0.044,0.0,False
+swipe_right_label,categorical,4,0.116,0.0,False
+age,integer (per value),42,0.892,0.6310796345964876,True
+height_cm,integer (per value),56,0.887,0.9803286476571644,True
+likes_received,integer (per value),201,0.7,0.8183701820179168,True
+mutual_matches,integer (per value),31,0.545,7.637614370782868e-206,False
+profile_pics_count,integer (per value),7,0.963,0.3784364156764121,True
+bio_length,integer (per value),501,0.537,0.7118699621220315,True
+message_sent_count,integer (per value),101,0.814,0.6584666633361828,True
+last_active_hour,integer (per value),24,0.942,0.5862076201826247,True
+app_usage_time_min,integer (per value),301,0.659,0.48108694444433897,True

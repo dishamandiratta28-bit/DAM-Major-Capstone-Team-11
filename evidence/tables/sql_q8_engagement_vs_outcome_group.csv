@@ -1,0 +1,5 @@
+outcome_group,users,avg_minutes,avg_swipe_right,avg_likes,avg_matches,avg_messages,avg_bio_len,avg_pics
+Connection,10068,150.7,0.499,99.5,13.83,50.5,248.9,3.0
+Friction,20052,150.1,0.503,99.6,13.96,49.9,250.3,2.97
+No Connection,10098,149.1,0.499,99.3,13.85,49.8,251.0,2.98
+Success,9782,149.6,0.5,99.7,13.75,50.2,250.3,3.01

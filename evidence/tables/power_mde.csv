@@ -1,0 +1,5 @@
+comparison,users_per_segment,"min_detectable_diff_pp(80%power,a=0.05)"
+2 equal segments,25000,0.99
+4 segments,12500,1.41
+6 segments (e.g. gender),8333,1.72
+10 segments,5000,2.22

@@ -1,0 +1,37 @@
+relationship_intent,location_type,users,success_pct,rank_in_intent
+Casual Dating,Remote Area,1421,20.62,1
+Casual Dating,Suburban,1346,19.76,2
+Casual Dating,Rural,1400,19.21,3
+Casual Dating,Urban,1361,19.1,4
+Casual Dating,Metro,1351,18.8,5
+Casual Dating,Small Town,1395,18.42,6
+Exploring,Urban,1350,20.37,1
+Exploring,Suburban,1427,19.62,2
+Exploring,Metro,1399,19.59,3
+Exploring,Remote Area,1459,18.85,4
+Exploring,Small Town,1425,17.12,5
+Exploring,Rural,1336,16.84,6
+Friends Only,Rural,1392,21.62,1
+Friends Only,Small Town,1378,21.48,2
+Friends Only,Urban,1332,20.95,3
+Friends Only,Metro,1425,19.79,4
+Friends Only,Suburban,1375,19.71,5
+Friends Only,Remote Area,1365,19.05,6
+Hookups,Suburban,1364,20.75,1
+Hookups,Small Town,1340,20.52,2
+Hookups,Metro,1357,20.41,3
+Hookups,Urban,1399,18.87,4
+Hookups,Remote Area,1364,18.84,5
+Hookups,Rural,1419,18.68,6
+Networking,Metro,1386,21.79,1
+Networking,Urban,1369,20.38,2
+Networking,Small Town,1402,20.19,3
+Networking,Suburban,1359,19.94,4
+Networking,Remote Area,1462,19.22,5
+Networking,Rural,1373,18.86,6
+Serious Relationship,Small Town,1403,19.81,1
+Serious Relationship,Remote Area,1448,19.48,2
+Serious Relationship,Urban,1407,19.19,3
+Serious Relationship,Metro,1375,19.13,4
+Serious Relationship,Rural,1411,18.92,5
+Serious Relationship,Suburban,1425,18.6,6

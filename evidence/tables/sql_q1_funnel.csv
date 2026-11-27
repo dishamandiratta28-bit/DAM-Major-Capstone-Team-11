@@ -1,0 +1,11 @@
+outcome_group,match_outcome,users,pct_of_users
+Connection,Instant Match,5078,10.16
+Connection,Mutual Match,4990,9.98
+Friction,Blocked,5049,10.1
+Friction,Catfished,5025,10.05
+Friction,Chat Ignored,5019,10.04
+Friction,Ghosted,4959,9.92
+No Connection,One-sided Like,5112,10.22
+No Connection,No Action,4986,9.97
+Success,Date Happened,4919,9.84
+Success,Relationship Formed,4863,9.73

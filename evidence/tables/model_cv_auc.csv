@@ -1,0 +1,5 @@
+target,model,cv_auc_mean,cv_auc_std
+is_success,Logistic (all features),0.5023151670104031,0.0070181463927628685
+is_success,Gradient boosting,0.4987959359503239,0.0036461652778220187
+is_friction,Logistic (all features),0.5023259969938039,0.006820445057485695
+is_friction,Gradient boosting,0.49831198355822054,0.0072971666306725115
