@@ -26,7 +26,7 @@ data/raw/            original Kaggle CSVs (base + extended)
 data/dating_app.db   SQLite database built by notebook 01 (git-ignored, reproducible)
 sql/                 01_schema, 02_load_transform, 03_analysis_queries
 notebooks/           01 load+SQL, 02 EDA+audit, 03 tests, 04 regression/PCA/models (executed)
-report/              stage1_problem_idea.md, final_report.md
+report/               final_report.md
 evidence/            figures/ and tables/ produced by the notebooks
 ai_use_notes/        AI_USE_LOG.md (disclosure at each stage)
 build_tools/         scripts used to regenerate/execute notebooks
