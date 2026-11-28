@@ -1,0 +1,1 @@
+I reviewed the hypothesis test results (notebook 03). We ran 115 tests and 5 were significant at p<0.05, which is about what chance alone predicts. None survived the multiple-testing correction, so no variable is reliably linked to success or friction
