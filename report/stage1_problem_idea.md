@@ -17,8 +17,6 @@ A dating app earns revenue and retention when users reach real outcomes, yet in 
 2. Whether time-of-day or engagement nudges would cut ghosting.
 3. Whether any segment deserves targeted safety or onboarding work.
 
-## Note on consultation
-The faculty advised that consulting an industry professional or mentor is not required for this project, so the problem was framed directly from the dataset and the managerial decisions above.
-
 ## To complete before final submission
+- [ ] Consult an industry professional (product/marketing analyst at a dating or social app) and record the discussion here: name, role, date, key points, how it changed the problem. _Not yet done; do not fabricate._
 - [ ] Add team names to README and collaborators on GitHub.

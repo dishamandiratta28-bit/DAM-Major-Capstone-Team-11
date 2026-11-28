@@ -2,7 +2,7 @@
 **Major Capstone of Data Analytics using Python** | Domain: Marketing / Product | Team: _add names_
 
 ## 1. Business problem
-The product team wants more users to reach Success (Date Happened or Relationship Formed) and fewer to hit Friction (Ghosted, Chat Ignored, Blocked, Catfished). We test which profile, behaviour and demographic variables are associated with those outcomes. (Faculty waived the industry-professional consultation; see `stage1_problem_idea.md`.)
+The product team wants more users to reach Success (Date Happened or Relationship Formed) and fewer to hit Friction (Ghosted, Chat Ignored, Blocked, Catfished). We test which profile, behaviour and demographic variables are associated with those outcomes. _(Industry-professional consultation notes to be added in `stage1_problem_idea.md`.)_
 
 ## 2. Data and SQL design
 50,000 users, 25 variables (Kaggle, synthetic). Normalised in SQLite into `users`, `profile`, `activity`, `interests` (150,000 rows, tags split with a recursive CTE) and `outcomes`, with a `v_user_360` view. The 10 raw outcomes are grouped: Success (Date Happened, Relationship Formed), Connection (Mutual/Instant Match), No Connection (No Action, One-sided Like), Friction (the four negative outcomes). Scripts: `sql/`.
