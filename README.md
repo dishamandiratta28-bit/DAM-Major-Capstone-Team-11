@@ -18,7 +18,7 @@ Marketing / Product analytics (consumer dating app).
 A dating app's product team wants more users to reach real-world outcomes (a date or a relationship) and fewer to end in friction (ghosted, chat ignored, blocked, catfished). **Which profile, behaviour or segment variables are associated with Success and Friction, and where should the team invest?**
 
 ## Key result (verified in notebooks 03-04)
-Across 115 hypothesis tests, 5 were significant at p<0.05 raw (about 5.8 expected by chance) and **none after Benjamini-Hochberg correction**. Cross-validated AUC is about 0.50 for every model. The data is also statistically uniform (synthetic). Recommendation: do not build features on these signals; run randomised experiments and collect real data. Full details in `report/final_report.md`.
+Across 115 hypothesis tests, 5 were significant at p<0.05 raw (about 5.8 expected by chance) and **none after Benjamini-Hochberg correction**. Cross-validated AUC is about 0.50 for every model. The data is also statistically uniform (synthetic). Recommendation: do not build features on these signals; run randomised experiments and collect real data. Full details in `final_report.md`.
 
 ## Repository layout
 ```
