@@ -4,11 +4,11 @@
 ## Team members
 | Name | GitHub | Role |
 |------|--------|------|
-| Disha Mandiratta | _@handle_ | _fill in_ |
-| Tamanna Joshi | _@handle_ | _fill in_ |
-| Karan Siwas | _@handle_ | _fill in_ |
-| Mahak Sahu | _@handle_ | _fill in_ |
-| Divyansh Gupta | _@handle_ | _fill in_ |
+| Disha Mandiratta | dishamandiratta28-bit|Analysis Owner : problem framing, SQL database, Python analysis, report | |
+| Tamanna Joshi | tamannajoshi55 |Checked file organisation in the repository|
+| Karan Siwas | 28-karansiwas-ui | Reviewed the final report|
+| Mahak Sahu | maheksahu24-beep | Reviewed the hypothesis test results  |
+| Divyansh Gupta | 28-divyanshgupta-glitch| Reviewed the recommendations |
 
 
 ## Domain
